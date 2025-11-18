@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "172875392588",
+    "project_id": "parkmeapp-6ffa9",
+    "storage_bucket": "parkmeapp-6ffa9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172875392588:android:6f03d8039cb685b0b1f6e9",
+        "android_client_info": {
+          "package_name": "com.Selma.park_me"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "172875392588-mboqgdhpmu0ae9v8a3shqu2tcis7k6ka.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd4IcpoC_ez9Jco62kc0GT3FzcpCJlVsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "172875392588-mboqgdhpmu0ae9v8a3shqu2tcis7k6ka.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
